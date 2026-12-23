@@ -1,0 +1,22 @@
+{
+    "name": "veldhost/sdk",
+    "description": "Official PHP SDK for veldhost, managed web hosting in the EU: sites, deploys, DNS, domains, email and a SQL data warehouse.",
+    "keywords": ["veldhost", "hosting", "web-hosting", "eu-hosting", "gdpr", "deploy", "dns", "data-warehouse", "sdk", "api-client"],
+    "homepage": "https://veldhost.eu",
+    "license": "MIT",
+    "authors": [{ "name": "veldhost", "email": "info@veldhost.eu", "homepage": "https://veldhost.eu" }],
+    "support": {
+        "docs": "https://veldhost.eu/docs/api-reference",
+        "issues": "https://github.com/Veldhost/veldhost-php/issues",
+        "source": "https://github.com/Veldhost/veldhost-php"
+    },
+    "require": { "php": "^8.3", "ext-curl": "*" },
+    "require-dev": { "phpstan/phpstan": "^2.1", "phpunit/phpunit": "^12.0" },
+    "autoload": { "psr-4": { "Veldhost\\": "src/" } },
+    "autoload-dev": { "psr-4": { "Veldhost\\Tests\\": "tests/" } },
+    "scripts": {
+        "generate": "@php bin/generate.php",
+        "test": ["phpstan analyse --no-progress", "phpunit"]
+    },
+    "config": { "sort-packages": true }
+}
